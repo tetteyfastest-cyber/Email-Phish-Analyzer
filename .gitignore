@@ -1,0 +1,15 @@
+# Python venv
+.venv/
+__pycache__/
+
+# Local config/secrets
+credentials.json
+token.json
+
+# Output
+reports/
+
+# OS & editor junk
+.DS_Store
+Thumbs.db
+.vscode/

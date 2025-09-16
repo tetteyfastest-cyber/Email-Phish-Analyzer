@@ -1,0 +1,18 @@
+# Basic settings (you can edit these)
+days_back: 7          # how many days of emails to analyze by default
+gmail_query: ""       # advanced Gmail query (optional). Example: 'in:inbox -category:social'
+max_messages: 200     # hard limit per run
+
+# Optional checks (all free)
+checks:
+  urlhaus: true           # check links against URLhaus
+  malwarebazaar: true     # check attachment hashes against MalwareBazaar
+  safebrowsing: false     # set to true only if you add a Safe Browsing API key below
+
+api_keys:
+  safebrowsing_key: ""    # if you make one at Google Cloud (free quota)
+
+output:
+  html_report: true
+  csv_report: true
+  json_report: true
